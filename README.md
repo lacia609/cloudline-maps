@@ -1,2 +1,69 @@
-# cloudline-maps
-OpenStreetMap (ODbL-1.0) precompiled offline vector maps (.vmap) for Cloudline
+# OpenStreetMap · 离线矢量地图
+
+© [OpenStreetMap contributors](https://www.openstreetmap.org/copyright)。本衍生数据库依照 [Open Database License 1.0（ODbL）](https://opendatacommons.org/licenses/odbl/1-0/) 共享。再分发时请保留署名和许可声明，并遵守相同方式共享条款。
+
+| 区域 | 地图文件 | 字节数 |
+|---|---|---:|
+| 北京市 | `cn_beijing.vmap` | 84,966,544 |
+| 天津市 | `cn_tianjin.vmap` | 44,296,356 |
+| 上海市 | `cn_shanghai.vmap` | 44,339,388 |
+| 重庆市 | `cn_chongqing.vmap` | 234,198,661 |
+| 河北省 | `cn_hebei.vmap` | 443,999,160 |
+| 山西省 | `cn_shanxi.vmap` | 232,738,971 |
+| 辽宁省 | `cn_liaoning.vmap` | 186,142,609 |
+| 吉林省 | `cn_jilin.vmap` | 312,771,427 |
+| 黑龙江省 | `cn_heilongjiang.vmap` | 451,405,240 |
+| 江苏省 | `cn_jiangsu.vmap` | 298,386,352 |
+| 浙江省 | `cn_zhejiang.vmap` | 254,234,962 |
+| 安徽省 | `cn_anhui.vmap` | 293,736,711 |
+| 福建省 | `cn_fujian.vmap` | 186,557,963 |
+| 江西省 | `cn_jiangxi.vmap` | 235,426,830 |
+| 山东省 | `cn_shandong.vmap` | 256,907,430 |
+| 河南省 | `cn_henan.vmap` | 307,138,934 |
+| 湖北省 | `cn_hubei.vmap` | 355,781,692 |
+| 湖南省 | `cn_hunan.vmap` | 288,968,610 |
+| 广东省 | `cn_guangdong.vmap` | 417,794,037 |
+| 海南省 | `cn_hainan.vmap` | 26,275,568 |
+| 四川省 | `cn_sichuan.vmap` | 795,351,758 |
+| 贵州省 | `cn_guizhou.vmap` | 250,600,441 |
+| 云南省 | `cn_yunnan.vmap` | 712,165,749 |
+| 陕西省 | `cn_shaanxi.vmap` | 374,286,322 |
+| 甘肃省 | `cn_gansu.vmap` | 813,199,762 |
+| 青海省 | `cn_qinghai.vmap` | 405,956,443 |
+| 台湾省（仅局部，不含台湾本岛） | `cn_taiwan.vmap` | 618,176 |
+| 内蒙古自治区 | `cn_neimenggu.vmap` | 1,409,318,365 |
+| 广西壮族自治区 | `cn_guangxi.vmap` | 337,927,055 |
+| 西藏自治区 | `cn_xizang.vmap` | 524,573,509 |
+| 宁夏回族自治区 | `cn_ningxia.vmap` | 95,467,740 |
+| 新疆维吾尔自治区 | `cn_xinjiang.vmap` | 776,719,501 |
+| 香港特别行政区 | `cn_hongkong.vmap` | 40,907,382 |
+| 澳门特别行政区 | `cn_macau.vmap` | 5,683,109 |
+| 深圳市 | `cn_city_shenzhen.vmap` | 40,101,870 |
+| 广州市 | `cn_city_guangzhou.vmap` | 75,464,786 |
+| 杭州市 | `cn_city_hangzhou.vmap` | 79,844,665 |
+| 南京市 | `cn_city_nanjing.vmap` | 31,475,793 |
+| 苏州市 | `cn_city_suzhou.vmap` | 63,896,048 |
+| 成都市 | `cn_city_chengdu.vmap` | 52,279,915 |
+| 武汉市 | `cn_city_wuhan.vmap` | 46,912,300 |
+| 西安市 | `cn_city_xian.vmap` | 45,400,209 |
+| 青岛市 | `cn_city_qingdao.vmap` | 23,903,913 |
+| 厦门市 | `cn_city_xiamen.vmap` | 7,953,831 |
+| 宁波市 | `cn_city_ningbo.vmap` | 33,713,079 |
+| 长沙市 | `cn_city_changsha.vmap` | 29,165,851 |
+| 郑州市 | `cn_city_zhengzhou.vmap` | 20,106,914 |
+| 合肥市 | `cn_city_hefei.vmap` | 24,162,873 |
+| 昆明市 | `cn_city_kunming.vmap` | 56,598,521 |
+| 沈阳市 | `cn_city_shenyang.vmap` | 20,627,036 |
+| 大连市 | `cn_city_dalian.vmap` | 19,719,509 |
+| 东莞市 | `cn_city_dongguan.vmap` | 27,030,386 |
+| 佛山市 | `cn_city_foshan.vmap` | 42,651,494 |
+| 珠海市 | `cn_city_zhuhai.vmap` | 15,422,126 |
+| 济南市 | `cn_city_jinan.vmap` | 30,453,797 |
+| 无锡市 | `cn_city_wuxi.vmap` | 32,938,263 |
+| 福州市 | `cn_city_fuzhou.vmap` | 39,250,703 |
+| 南昌市 | `cn_city_nanchang.vmap` | 22,542,404 |
+| 南宁市 | `cn_city_nanning.vmap` | 32,691,529 |
+| 海口市 | `cn_city_haikou.vmap` | 5,059,295 |
+| 哈尔滨市 | `cn_city_haerbin.vmap` | 10,628,903 |
+| 乌鲁木齐市 | `cn_city_wulumuqi.vmap` | 8,192,508 |
+| 台北市 | `cn_city_taibei`（未收录） | — |
